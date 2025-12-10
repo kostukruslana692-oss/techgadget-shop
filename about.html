@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О компании - TechGadget</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        /* Стили для внутренней навигации */
+        .section-nav {
+            position: sticky;
+            top: 100px;
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .section-nav .nav-link {
+            color: #555;
+            padding: 10px 15px;
+            margin-bottom: 5px;
+            border-radius: 5px;
+            border-left: 4px solid transparent;
+            transition: all 0.3s;
+        }
+        
+        .section-nav .nav-link:hover,
+        .section-nav .nav-link.active {
+            background-color: rgba(13, 110, 253, 0.1);
+            color: #0d6efd;
+            border-left-color: #0d6efd;
+        }
+        
+        /* Стили для контентных разделов */
+        .content-section {
+            padding: 40px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .content-section:last-child {
+            border-bottom: none;
+        }
+        
+        .section-image {
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin: 20px 0;
+            max-height: 400px;
+            object-fit: cover;
+        }
+        
+        .team-member {
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+        
+        .team-member:hover {
+            transform: translateY(-5px);
+            background: #f8f9fa;
+        }
+        
+        .team-member img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 5px solid #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+    <!-- Навигация (точно как в index.html) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-laptop"></i> TechGadget
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="catalog.html">Каталог</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="about.html">О компании</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacts.html">Контакты</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-primary ms-2" href="order.html">Заказать</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Основной контент страницы -->
+    <main class="container my-5">
+        <!-- Заголовок страницы -->
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold mb-3">О компании TechGadget</h1>
+        </div>
+        
+        <div class="row">
+            <!-- Левая колонка - Навигация по разделам -->
+            <div class="col-lg-3 mb-4">
+                <div class="section-nav">
+                    <h5 class="mb-3">
+                        <i class="bi bi-list-task text-primary me-2"></i>Содержание
+                    </h5>
+                    <nav class="nav flex-column" id="section-nav">
+                        <a class="nav-link" href="#about-us">
+                            <i class="bi bi-building me-2"></i>О компании
+                        </a>
+                        <a class="nav-link" href="#history">
+                            <i class="bi bi-clock-history me-2"></i>История
+                        </a>
+                        <a class="nav-link" href="#values">
+                            <i class="bi bi-star me-2"></i>Ценности
+                        </a>
+                        <a class="nav-link" href="#achievements">
+                            <i class="bi bi-trophy me-2"></i>Достижения
+                        </a>
+                        <a class="nav-link" href="#top">
+                            <i class="bi bi-arrow-up me-2"></i>К началу страницы
+                        </a>
+                    </nav>
+                    
+                    <!-- Контакты в сайдбаре -->
+                    <div class="mt-4 pt-3 border-top">
+                        <h6 class="mb-3">
+                            <i class="bi bi-telephone text-primary me-2"></i>Контакты
+                        </h6>
+                        <p class="small mb-1">
+                            <strong>Телефон:</strong><br>
+                            <a href="tel:+74951234567" class="text-decoration-none">+7 (495) 123-45-67</a>
+                        </p>
+                        <p class="small mb-0">
+                            <strong>Email:</strong><br>
+                            <a href="mailto:info@techgadget.ru" class="text-decoration-none">info@techgadget.ru</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Правая колонка - Контент разделов -->
+            <div class="col-lg-9">
+                <div id="top"></div>
+                
+                <!-- Раздел 1: О компании -->
+                <section id="about-us" class="content-section">
+                    <h2 class="mb-4">
+                        <i class="bi bi-building text-primary me-2"></i>О компании
+                    </h2>
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <p class="lead">
+                                <strong>TechGadget</strong> — это ведущий российский ритейлер электроники премиум-класса
+                            </p>
+                            <p>
+                                Мы очень добрые милые и смешные.
+                            </p>
+                            
+                        </div>
+                        <div class="col-md-4">
+                            <img src="assets/home-banner.webp" 
+                                 alt="Офис TechGadget" class="img-fluid section-image">
+                        </div>
+                    </div>
+                    
+                    <div class="row mt-4">
+                        <div class="col-md-3 text-center">
+                            <div class="p-3">
+                                <h3 class="text-primary">14+</h3>
+                                <p class="mb-0">лет на рынке</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 text-center">
+                            <div class="p-3">
+                                <h3 class="text-primary">5000+</h3>
+                                <p class="mb-0">товаров в каталоге</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 text-center">
+                            <div class="p-3">
+                                <h3 class="text-primary">250k+</h3>
+                                <p class="mb-0">довольных клиентов</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 text-center">
+                            <div class="p-3">
+                                <h3 class="text-primary">85</h3>
+                                <p class="mb-0">городов доставки</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                
+                <!-- Раздел 3: История -->
+                <section id="history" class="content-section">
+                    <h2 class="mb-4">
+                        <i class="bi bi-clock-history text-primary me-2"></i>История развития
+                    </h2>
+                    
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">2024</div>
+                            <div class="timeline-content">
+                                <h5>Основание компании</h5>
+                                <p>Однажды я сидел на отдыхе в гамаке на Бали и подумал: "Я хочу открыть свой магазин!".</p>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-year">2025</div>
+                            <div class="timeline-content">
+                                <h5>Сейчас</h5>
+                                <p>Я синоним слова "успешный успех".</p>
+                            </div>
+                        </div>
+                        
+                        
+                <!-- Раздел 5: Ценности -->
+                <section id="values" class="content-section">
+                    <h2 class="mb-4">
+                        <i class="bi bi-star text-primary me-2"></i>Наши ценности
+                    </h2>
+                    
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center">
+                                    <div class="mb-3">
+                                        <i class="bi bi-person-heart fs-1 text-primary"></i>
+                                    </div>
+                                    <h4>Клиентоцентричность</h4>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center">
+                                    <div class="mb-3">
+                                        <i class="bi bi-lightbulb fs-1 text-primary"></i>
+                                    </div>
+                                    <h4>Инновации</h4>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4 mb-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <div class="card-body text-center">
+                                    <div class="mb-3">
+                                        <i class="bi bi-shield-check fs-1 text-primary"></i>
+                                    </div>
+                                    <h4>Надежность</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Раздел 6: Достижения -->
+                <section id="achievements" class="content-section">
+                    <h2 class="mb-4">
+                        <i class="bi bi-trophy text-primary me-2"></i>Наши достижения
+                    </h2>
+                    
+                    <div class="row">
+                        <div class="col-md-6">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    Лучший онлайн-магазин электроники 2023
+                                    <span class="badge bg-primary">Russian E-commerce Awards</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    Выбор покупателей
+                                    <span class="badge bg-primary">Яндекс.Маркет</span>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    Лучший клиентский сервис
+                                    <span class="badge bg-primary">Retail Awards 2022</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card bg-light">
+                                <div class="card-body">
+                                    <h5 class="card-title">Партнеры</h5>
+                                    <p class="card-text">Мы сотрудничаем с ведущими мировыми брендами:</p>
+                                    <div class="d-flex flex-wrap gap-3">
+                                        <span class="badge bg-secondary p-2">Apple</span>
+                                        <span class="badge bg-secondary p-2">Samsung</span>
+                                        <span class="badge bg-secondary p-2">Бимба</span>
+                                        <span class="badge bg-secondary p-2">НИУ ВШЭ</span>
+                                        <span class="badge bg-secondary p-2">Dell</span>
+                                        <span class="badge bg-secondary p-2">Google</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+        
+        <!-- Кнопка "Наверх" -->
+        <a href="#top" class="btn btn-primary back-to-top shadow" title="Наверх">
+            <i class="bi bi-arrow-up"></i>
+        </a>
+    </main>
+
+    <!-- Футер (точно как в index.html) -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5 class="mb-3">
+                        <i class="bi bi-laptop"></i> TechGadget
+                    </h5>
+                    <p>Магазин электроники премиум-класса. Лучшие гаджеты по оптимальным ценам.</p>
+                    <div class="social-icons">
+                        <a href="#" class="text-white me-3"><i class="bi bi-telegram fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-vk fs-5"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-youtube fs-5"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-instagram fs-5"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5 class="mb-3">Контакты</h5>
+                    <p><i class="bi bi-envelope me-2"></i> info@techgadget.ru</p>
+                    <p><i class="bi bi-telephone me-2"></i> +7 (495) 123-45-67</p>
+                    <p><i class="bi bi-geo-alt me-2"></i> г. Москва, ул. Технологическая, д. 15</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5 class="mb-3">Быстрые ссылки</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Главная</a></li>
+                        <li><a href="catalog.html" class="text-white text-decoration-none">Каталог</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">О компании</a></li>
+                        <li><a href="contacts.html" class="text-white text-decoration-none">Контакты</a></li>
+                        <li><a href="order.html" class="text-white text-decoration-none">Оформить заказ</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="bg-light my-4">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">© 2024 TechGadget. Все права защищены.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-white text-decoration-none me-3">Политика конфиденциальности</a>
+                    <a href="#" class="text-white text-decoration-none">Пользовательское соглашение</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключение скриптов -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    
+    <!-- Скрипт для внутренней навигации -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Подсветка активной страницы в основной навигации
+            document.querySelectorAll('.nav-link').forEach(link => {
+                if (link.href === window.location.href || 
+                    link.getAttribute('href') === 'about.html') {
+                    link.classList.add('active');
+                }
+            });
+            
+            // Внутренняя навигация по разделам
+            const sections = document.querySelectorAll('.content-section');
+            const navLinks = document.querySelectorAll('#section-nav .nav-link');
+            
+            // Функция для определения активного раздела
+            function setActiveSection() {
+                let current = '';
+                const scrollPos = window.scrollY + 100;
+                
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    
+                    if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+            
+            // Слушаем скролл
+            window.addEventListener('scroll', setActiveSection);
+            
+            // Плавная прокрутка для ссылок навигации
+            document.querySelectorAll('#section-nav .nav-link').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#top') {
+                        window.scrollTo({
+                            top: 0,
+                            behavior: 'smooth'
+                        });
+                    } else {
+                        const targetElement = document.querySelector(targetId);
+                        if (targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 80,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+            
+            // Показывать/скрывать кнопку "Наверх"
+            const backToTopBtn = document.querySelector('.back-to-top');
+            
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 300) {
+                    backToTopBtn.style.display = 'block';
+                } else {
+                    backToTopBtn.style.display = 'none';
+                }
+            });
+            
+            // Инициализация при загрузке
+            setActiveSection();
+        });
+    </script>
+</body>
+</html>
